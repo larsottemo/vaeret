@@ -9,13 +9,14 @@ Automatisk oppdatert værdata for **Svolvær** (Lofoten) via GitHub Actions + [O
 |--------|-------|
 | 🌧 **Nedbør siste to døgn** | 23.7 mm (2026-12-14 + 2026-12-15) |
 | 💨 **Vindstyrke i går** | maks 43.9 m/s · snitt 27.9 m/s |
-| 🌡 **Dagens temperatur** | 5.5 °C |
-| 📉 **Lufttrykk for 4 dager siden** | 1016.1 hPa |
-| 📈 **Lufttrykk i dag** | 992.5 hPa |
+| 🌡 **Dagens temperatur** | 5.0 °C |
+| 📉 **Lufttrykk for 4 dager siden** | 1019.5 hPa |
+| 📈 **Lufttrykk i dag** | 988.7 hPa |
 
-*Sist oppdatert: 2026-12-16 05:07 (Europe/Oslo)*  
+*Sist oppdatert: 2026-12-16 17:22 (Europe/Oslo)*  
 *Data: [Open-Meteo](https://open-meteo.com) · Koordinater: 68.2342, 14.5683*
 <!-- WEATHER-END -->
+
 
 
 
