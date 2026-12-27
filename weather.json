@@ -2,14 +2,14 @@
   "location": "Svolvær",
   "latitude": 68.2342,
   "longitude": 14.5683,
-  "updated": "2026-12-27T10:51:47+01:00",
-  "updated_local": "2026-12-27 10:51",
+  "updated": "2026-12-27T18:33:04+01:00",
+  "updated_local": "2026-12-27 18:33",
   "precipitation_last_2_days_mm": 16.4,
   "precipitation_period": "2026-12-25 + 2026-12-26",
   "wind_yesterday_max_ms": 40.7,
   "wind_yesterday_mean_ms": 30.9,
-  "temperature_now_c": 4.0,
-  "pressure_4_days_ago_hpa": 999.8,
-  "pressure_now_hpa": 981.1,
-  "wind_now_ms": 21.2
+  "temperature_now_c": 4.3,
+  "pressure_4_days_ago_hpa": 998.4,
+  "pressure_now_hpa": 968.9,
+  "wind_now_ms": 39.6
 }
